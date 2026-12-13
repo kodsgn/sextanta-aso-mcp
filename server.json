@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sextanta/aso",
+  "title": "Sextanta ASO",
+  "description": "App Store ASO: search results, app history, keyword popularity, metadata and App Review checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sextanta.com/mcp/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://api.sextanta.com/mcp" }
+  ]
+}
