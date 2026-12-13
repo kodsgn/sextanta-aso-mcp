@@ -3,8 +3,31 @@
   "name": "com.sextanta/aso",
   "title": "Sextanta ASO",
   "description": "App Store ASO: search results, app history, keyword popularity, metadata and App Review checks.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://sextanta.com/mcp/",
+  "icons": [
+    {
+      "src": "https://sextanta.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://sextanta.com/icon-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://sextanta.com/icon-64.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "64x64"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
