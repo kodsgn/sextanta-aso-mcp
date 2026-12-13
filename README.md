@@ -65,7 +65,7 @@ Or copy the folder into `~/.claude/skills/` (Claude Code) or your agent's skills
 
 ## Privacy
 
-Prompts and conversations are not sent to the server — only tool arguments such as a search term or an app id. Public App Store data the tools read is added to Sextanta's shared history of public data. Limits are counted per network with a hashed tag, not an IP address. See the [privacy policy](https://sextanta.com/privacy/) and [terms](https://sextanta.com/terms/).
+Prompts and conversations are not sent to the server — only tool arguments such as a search term or an app id. What is kept: search terms checked with `keyword_popularity` stay in Sextanta's shared popularity cache and its daily history (not linked to who asked); App Store search results are cached for up to 6 hours; public App Store data the tools read is added to Sextanta's shared history of public data. `assistant_questions` sends the app's public name, subtitle and release notes to DeepSeek to write the questions. Limits are counted per network with a hashed tag, not an IP address (or by your license, with a Sextanta API token). See the [privacy policy](https://sextanta.com/privacy/) and [terms](https://sextanta.com/terms/).
 
 ## More
 
